@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "stream",
+        "name": "Test Creek",
+        "width": 2.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [7.5025, 51.5000],
+          [7.5025, 51.5020]
+        ]
+      }
+    }
+  ]
+}

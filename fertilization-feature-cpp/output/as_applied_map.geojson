@@ -1,0 +1,701 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "sessionId": "test_session_001",
+    "operator": "Test Operator",
+    "product": "NPK Fertilizer",
+    "nominalRate": 150,
+    "unit": "kg/ha",
+    "startTime": "2025-11-13T13:42:10Z",
+    "endTime": "2025-11-13T13:42:10Z",
+    "pointCount": 49
+  },
+  "features": [
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50072360, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:19Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50151956, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:20Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50224315, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:21Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50289439, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:22Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50361799, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:23Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50441395, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:24Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50513755, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:25Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50586115, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:26Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50651238, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:27Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50723598, 51.50000000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:29Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49920404, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:30Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49848044, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:31Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49782921, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:32Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49710561, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:33Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49638201, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:34Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49558605, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:35Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49486245, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:36Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49421121, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:37Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49348762, 51.50030000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:38Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50007236, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:39Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50079596, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:40Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50151956, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:41Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50224315, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:42Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50296675, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:43Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50369035, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:44Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50441395, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:45Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50513755, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:46Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50586115, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:47Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50658474, 51.50060000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:48Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49992764, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:49Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49920404, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:50Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49848044, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:51Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49782921, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:52Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49710561, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:53Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49630965, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:54Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49558605, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:56Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49486245, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:57Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49421121, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:58Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49348762, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:41:59Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.49276402, 51.50090000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:00Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50079596, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:01Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50151956, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:02Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50224315, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:03Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50296675, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:04Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50369035, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:05Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50441395, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:06Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50513755, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:07Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50586115, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:08Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+},
+    {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [7.50658474, 51.50120000]
+  },
+  "properties": {
+    "timestamp": "2025-11-13T13:42:09Z",
+    "applicationRate": 150.00000000,
+    "unit": "kg/ha",
+    "activeSections": [1, 2, 3, 4, 5, 6, 7, 8],
+    "sectionsCount": 8
+  }
+}
+  ]
+}

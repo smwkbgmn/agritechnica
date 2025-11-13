@@ -1,0 +1,837 @@
+{
+	"info": {
+		"_postman_id": "da891374-172c-40df-bae8-83c9558d4ac2",
+		"name": "NEVONEX Cloud Hackathon",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Add an organization to a feature",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"organizationId\": \"{{organization_id}}\"\n}   "
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/organizations",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"features",
+						"{{feature_id}}",
+						"organizations"
+					]
+				},
+				"description": "Allow an organization to use an feature"
+			},
+			"response": [
+				{
+					"name": "OK",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"organizationId\": \"<string‚>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/:feature_id/organizations",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								":feature_id",
+								"organizations"
+							],
+							"variable": [
+								{
+									"key": "feature_id"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "text",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "text/plain"
+						}
+					],
+					"cookie": [],
+					"body": ""
+				},
+				{
+					"name": "The calling content provider is not permitted access to this feature.",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"organizationId\": \"<string‚>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/:feature_id/organizations",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								":feature_id",
+								"organizations"
+							],
+							"variable": [
+								{
+									"key": "feature_id"
+								}
+							]
+						}
+					},
+					"status": "Forbidden",
+					"code": 403,
+					"_postman_previewlanguage": "text",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "text/plain"
+						}
+					],
+					"cookie": [],
+					"body": ""
+				},
+				{
+					"name": "Bad Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"organizationId\": \"<string‚>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/:feature_id/organizations",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								":feature_id",
+								"organizations"
+							],
+							"variable": [
+								{
+									"key": "feature_id"
+								}
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "text",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "text/plain"
+						}
+					],
+					"cookie": [],
+					"body": ""
+				}
+			]
+		},
+		{
+			"name": "get FEU with FEATURE installed",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/feus",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"feus"
+					],
+					"query": [
+						{
+							"key": "feature_id",
+							"value": "{{feature_id}}",
+							"disabled": true
+						},
+						{
+							"key": "organization_id",
+							"value": "96WD5V",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "send file to feature",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": []
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/feu/{{feu_id}}/files",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"features",
+						"{{feature_id}}",
+						"feu",
+						"{{feu_id}}",
+						"files"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "send message to feature",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/octet-stream",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "hello world",
+					"options": {
+						"raw": {
+							"language": "text"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/feu/{{feu_id}}/messages",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"features",
+						"{{feature_id}}",
+						"feu",
+						"{{feu_id}}",
+						"messages"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Subscription",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"type\": \"http\",\n    \"configuration\": {\n        \"subscriberUrl\": \"{{subscribe_url}}\",\n        \"headers\": { \n            \"Content-Type\": \"application/json\", \n            \"Accept\": \"*/*\" ,\n            \"Token\":12345\n            },\n        \"method\": \"POST\"\n    },\n    \"feature_id\": \"{{feature_id}}\"\n}"
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/subscriptions",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"subscriptions"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "OK",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"id\": \"<string>\",\n    \"type\": \"<string>\",\n    \"configuration\": {\n        \"subscriberUrl\": \"<string>\",\n        \"headers\": \"<object>\",\n        \"method\": \"<string>\"\n    },\n    \"feature_id\": \"<string>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n \"id\": \"<string>\",\n \"type\": \"<string>\",\n \"configuration\": {\n  \"subscriberUrl\": \"<string>\",\n  \"headers\": \"<object>\",\n  \"method\": \"<string>\"\n },\n \"feature_id\": \"<string>\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Get Subscriptions",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/subscriptions",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"subscriptions"
+					],
+					"query": [
+						{
+							"key": "feature_id",
+							"value": "{{feature_id}}",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "OK",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"id\": \"<string>\",\n    \"type\": \"<string>\",\n    \"configuration\": {\n        \"subscriberUrl\": \"<string>\",\n        \"headers\": \"<object>\",\n        \"method\": \"<string>\"\n    },\n    \"feature_id\": \"<string>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n \"id\": \"<string>\",\n \"type\": \"<string>\",\n \"configuration\": {\n  \"subscriberUrl\": \"<string>\",\n  \"headers\": \"<object>\",\n  \"method\": \"<string>\"\n },\n \"feature_id\": \"<string>\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Retrive list of files",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/files",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"files"
+					]
+				},
+				"description": "Retrieves a list of files, that are available for the content provider"
+			},
+			"response": [
+				{
+					"name": "OK",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/files?downloaded=<boolean>",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"files"
+							],
+							"query": [
+								{
+									"key": "downloaded",
+									"value": "<boolean>"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "[\n {\n  \"file_id\": \"<string>\",\n  \"checksum_md5\": \"<string>\",\n  \"feature_id\": \"<string>\",\n  \"feu_id\": \"<string>\",\n  \"organization_id\": \"<string>\",\n  \"download_url\": \"<string>\"\n },\n {\n  \"file_id\": \"<string>\",\n  \"checksum_md5\": \"<string>\",\n  \"feature_id\": \"<string>\",\n  \"feu_id\": \"<string>\",\n  \"organization_id\": \"<string>\",\n  \"download_url\": \"<string>\"\n }\n]"
+				}
+			]
+		},
+		{
+			"name": "Remove organization from feature",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/organizations/{{organization_id}}",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"features",
+						"{{feature_id}}",
+						"organizations",
+						"{{organization_id}}"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "OK",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/organizations/{{organization_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								"{{feature_id}}",
+								"organizations",
+								"{{organization_id}}"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				},
+				{
+					"name": "Forbidden",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/organizations/{{organization_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								"{{feature_id}}",
+								"organizations",
+								"{{organization_id}}"
+							]
+						}
+					},
+					"status": "Forbidden",
+					"code": 403,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": "The calling content provider is not permitted access to this feature."
+				},
+				{
+					"name": "Bad Request",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/features/{{feature_id}}/organizations/{{organization_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"features",
+								"{{feature_id}}",
+								"organizations",
+								"{{organization_id}}"
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				}
+			]
+		},
+		{
+			"name": "Delete Subscription",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"var encoded_url = encodeURIComponent(pm.environment.get(\"subscribe_url\"));",
+							"pm.environment.set(\"encoded_subscribe_url\", encoded_url);",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/v1/subscriptions?feature_id={{feature_id}}&url={{encoded_subscribe_url}}",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"subscriptions"
+					],
+					"query": [
+						{
+							"key": "feature_id",
+							"value": "{{feature_id}}"
+						},
+						{
+							"key": "url",
+							"value": "{{encoded_subscribe_url}}"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "No content. The subscription was deleted.",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"id\": \"<string>\",\n    \"type\": \"<string>\",\n    \"configuration\": {\n        \"subscriberUrl\": \"<string>\",\n        \"headers\": \"<object>\",\n        \"method\": \"<string>\"\n    },\n    \"feature_id\": \"<string>\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions"
+							]
+						}
+					},
+					"status": "No Content",
+					"code": 204,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n \"id\": \"<string>\",\n \"type\": \"<string>\",\n \"configuration\": {\n  \"subscriberUrl\": \"<string>\",\n  \"headers\": \"<object>\",\n  \"method\": \"<string>\"\n },\n \"feature_id\": \"<string>\"\n}"
+				},
+				{
+					"name": "Bad Request. Single subscription found for the feature.",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions/{{subscription_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions",
+								"{{subscription_id}}"
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				},
+				{
+					"name": "Forbidden. The calling provider was not found / does not own the feature.",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions/{{subscription_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions",
+								"{{subscription_id}}"
+							]
+						}
+					},
+					"status": "Forbidden",
+					"code": 403,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				},
+				{
+					"name": "Not Found. No subscriptions found for the feature / the feature id does not exist / the url is not registered.",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/subscriptions/{{subscription_id}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"subscriptions",
+								"{{subscription_id}}"
+							]
+						}
+					},
+					"status": "Not Found",
+					"code": 404,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "accessTokenUrl",
+				"value": "https://sandbox.keycloak.nevonex.com/realms/MOBILITY_DEV/protocol/openid-connect/token",
+				"type": "string"
+			},
+			{
+				"key": "clientSecret",
+				"value": "24db5388-3dfc-4101-92ed-e43b0752837f",
+				"type": "string"
+			},
+			{
+				"key": "clientId",
+				"value": "cp-client-hackathon",
+				"type": "string"
+			},
+			{
+				"key": "tokenName",
+				"value": "token",
+				"type": "string"
+			},
+			{
+				"key": "scope",
+				"value": "openid",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "client_credentials",
+				"type": "string"
+			},
+			{
+				"key": "accessToken",
+				"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJJalBtaXNseXBnR0FnbE1BQ3F5Wk9EemEzdWVqamxfLTBidFlWNGdUeUdzIn0.eyJleHAiOjE2MDAwNzQyNjgsImlhdCI6MTYwMDA3MDY2OCwianRpIjoiMzQ5MzEyMDEtZjA0Mi00NTUwLWI2ZDktODhjYmU0MjFiZWRkIiwiaXNzIjoiaHR0cHM6Ly9wMzMuYXV0aHouYm9zY2guY29tL2F1dGgvcmVhbG1zL25ldm9uZXhfcWEiLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiOWFlMDkxMTEtOGYwZS00NmZiLWJkNmUtODc0MTlhN2I2OTJjIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoiY3ZvLWNsaWVudCIsInNlc3Npb25fc3RhdGUiOiIzMzc1OTg5MC05ZmYzLTQ0ZDYtOWRiOS0zZmZkZjhiNGU3NDQiLCJhY3IiOiIxIiwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iXX0sInJlc291cmNlX2FjY2VzcyI6eyJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InByb3ZpZGVyLWZlYXR1cmVzOm5lOmNyZWF0ZSBmaWxlczpjcDp1cGxvYWQgaW1hZ2VzOm5lOnVwbG9hZCBwcm9maWxlIGZlYXR1cmVzLWZldS1tZXNzYWdlczpjcDp3cml0ZSBpbWFnZXM6Y3A6dXBsb2FkIGZlYXR1cmUtYXJjaGl2ZXM6bmU6Y3JlYXRlIGZlYXR1cmU6bmU6Y3JlYXRlIGVtYWlsIiwiY2xpZW50SWQiOiJjdm8tY2xpZW50IiwiY2xpZW50SG9zdCI6IjE5NC4zOS4yMTguMTAiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsInByZWZlcnJlZF91c2VybmFtZSI6InNlcnZpY2UtYWNjb3VudC1jdm8tY2xpZW50IiwiY2xpZW50QWRkcmVzcyI6IjE5NC4zOS4yMTguMTAifQ.UyfgGW0PnVnby8b3Ez5sDDwREcvgpdKq4ZeUPjmmGO_a4GWWeJH6s2kHAg-Gixn9CjlTq3F19-vldcQZaBygrnVseGl0BRr2jCOeDGZlN-pmE_fSm_Vhz6SiwjkwyTPbD8W3rUOrHh-NXCzAsx2DB7wApuV3GsbRXXQ_eSqfUldtEzl6rXjUNtroMLYIz_n2G_lzGeiLVAtKqImcyoGEWmkGcF5BuPcuAicUiFEr6-Dt67naWXvbDWhzbkoVpx6otojv0W7nvqD5AiBLH2ifgyTuILB7rQvk42ZdxVaAS4i1yUB-eE7bDhWbNCEqKIFkPh5d3Gsx0Sm85xNKcrsMAw",
+				"type": "string"
+			},
+			{
+				"key": "tokenType",
+				"value": "bearer",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "providm",
+			"value": ""
+		}
+	]
+}

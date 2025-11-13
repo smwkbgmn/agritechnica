@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "fieldId": "test_field_001",
+        "fieldName": "Test Field North",
+        "area": 5.2,
+        "unit": "hectares"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.500, 51.500],
+            [7.505, 51.500],
+            [7.505, 51.502],
+            [7.500, 51.502],
+            [7.500, 51.500]
+          ]
+        ]
+      }
+    }
+  ]
+}

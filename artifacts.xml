@@ -1,0 +1,2797 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<repository name='Bundle pool' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1'>
+  <properties size='2'>
+    <property name='p2.system' value='true'/>
+    <property name='p2.timestamp' value='1762502180491'/>
+  </properties>
+  <mappings size='3'>
+    <rule filter='(&amp; (classifier=osgi.bundle))' output='${repoUrl}/plugins/${id}_${version}.jar'/>
+    <rule filter='(&amp; (classifier=binary))' output='${repoUrl}/binary/${id}_${version}'/>
+    <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
+  </mappings>
+  <artifacts size='533'>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.core' version='1.4.100.v202103232321'>
+      <properties size='1'>
+        <property name='download.size' value='62021'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.views.log' version='1.3.200.v20220310-1555'>
+      <properties size='1'>
+        <property name='download.size' value='176334'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.core.ssl.feature' version='1.1.501.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='20183'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.core.native' version='6.2.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='69206'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.jdt.ui' version='1.17.2.20210603-1006'>
+      <properties size='1'>
+        <property name='download.size' value='27472'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.jsp.jasper' version='1.1.600.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='27991'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.security.ui' version='1.3.200.v20220115-0654'>
+      <properties size='1'>
+        <property name='download.size' value='174685'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ocl' version='3.17.0.v20220309-0840'>
+      <properties size='1'>
+        <property name='download.size' value='1195649'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.databinding.property' version='1.9.0.v20210619-1129'>
+      <properties size='1'>
+        <property name='download.size' value='166992'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.jarprocessor' version='1.2.300.v20220420-1427'>
+      <properties size='1'>
+        <property name='download.size' value='69670'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.model' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='657705'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.variables' version='3.5.100.v20210721-1355'>
+      <properties size='1'>
+        <property name='download.size' value='36495'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.make.ui' version='8.1.200.202205060838'>
+      <properties size='1'>
+        <property name='download.size' value='527696'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.css.swt' version='0.14.500.v20220511-1639'>
+      <properties size='1'>
+        <property name='download.size' value='206602'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.activation' version='2.0.0.v20201118-1818'>
+      <properties size='1'>
+        <property name='download.size' value='82645'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.transport.ecf' version='1.3.300.v20220512-1321'>
+      <properties size='1'>
+        <property name='download.size' value='46146'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.core' version='3.30.0.v20220524-1333'>
+      <properties size='1'>
+        <property name='download.size' value='7017579'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.xml.core' version='1.2.500.v202201311924'>
+      <properties size='1'>
+        <property name='download.size' value='829983'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.google.guava' version='30.1.0.v20210127-2300'>
+      <properties size='1'>
+        <property name='download.size' value='3034767'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.rcp' version='4.24.0.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='21471'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gef' version='3.11.0.201606061308'>
+      <properties size='1'>
+        <property name='download.size' value='999341'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.hamcrest.core' version='1.3.0.v20180420-1519'>
+      <properties size='1'>
+        <property name='download.size' value='66997'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.extras.feature' version='1.4.1600.v20220518-1326'>
+      <properties size='1'>
+        <property name='download.size' value='21448'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.bindings' version='0.13.100.v20210722-1426'>
+      <properties size='1'>
+        <property name='download.size' value='46949'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.xml' version='1.9.1.v20190730-1743'>
+      <properties size='1'>
+        <property name='download.size' value='46669'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.tools.templates.core' version='1.2.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='14456'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.managedbuilder.core' version='9.4.0.202205311434'>
+      <properties size='1'>
+        <property name='download.size' value='1506301'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.providers' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='140786'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.platform' version='4.24.0.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='706069'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.feature.model' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='334732'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.codec' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='128467'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.httpcore' version='4.4.15.v20220209-2345'>
+      <properties size='1'>
+        <property name='download.size' value='363236'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.ecore.xmi' version='2.16.0.v20190528-0725'>
+      <properties size='1'>
+        <property name='download.size' value='236914'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.graph' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='105815'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.core' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='120360'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.osgi.util' version='3.7.0.v20220427-2144'>
+      <properties size='1'>
+        <property name='download.size' value='12919'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.codegen.ui' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='36258'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.tm.terminal.control' version='5.3.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='219945'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.discovery.compatibility' version='1.2.200.v20220210-1157'>
+      <properties size='1'>
+        <property name='download.size' value='60046'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtext.util' version='2.27.0.v20220530-0355'>
+      <properties size='1'>
+        <property name='download.size' value='315199'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.renderers.swt' version='0.15.500.v20220511-1638'>
+      <properties size='1'>
+        <property name='download.size' value='256336'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.properties' version='7.0.1.202205300817'>
+      <properties size='1'>
+        <property name='download.size' value='387249'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fdfcal.common.ui' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='5177'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.ide' version='3.16.100.v20220310-1350'>
+      <properties size='1'>
+        <property name='download.size' value='11783'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.gdl.validator' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='2045765'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.workspace' version='1.5.1.201805140824'>
+      <properties size='1'>
+        <property name='download.size' value='87146'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.java.codegen.ui' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='33671'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.diagram' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='726091'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.common' version='3.7.11.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='105222'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.alg.force' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='132242'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.themes' version='1.2.1800.v20220316-1102'>
+      <properties size='1'>
+        <property name='download.size' value='38665'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.util.ajax' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='64161'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.help' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='738823'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.httpclient5.feature' version='1.1.600.v20220215-0126'>
+      <properties size='1'>
+        <property name='download.size' value='28569'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.frameworkadmin.equinox' version='1.2.200.v20220315-2155'>
+      <properties size='1'>
+        <property name='download.size' value='70788'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ocl.common' version='1.17.0.v20220309-0840'>
+      <properties size='1'>
+        <property name='download.size' value='37151'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtend.lib' version='2.27.0.v20220530-0353'>
+      <properties size='1'>
+        <property name='download.size' value='112544'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ant.core' version='3.6.400.v20220317-1003'>
+      <properties size='1'>
+        <property name='download.size' value='109972'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='jakarta.activation' version='1.2.2.v20201119-1642'>
+      <properties size='1'>
+        <property name='download.size' value='61849'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.actions' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='223920'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.cpp.codegen' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='18945402'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.ssl' version='1.2.401.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='15801'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.maven.indexer' version='1.18.1.20211011-2139'>
+      <properties size='1'>
+        <property name='download.size' value='5295073'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.commands' version='3.10.200.v20220512-0851'>
+      <properties size='1'>
+        <property name='download.size' value='117314'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.resources' version='3.17.0.v20220517-0751'>
+      <properties size='1'>
+        <property name='download.size' value='912827'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.query' version='7.0.0.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='504927'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.debug.ui' version='8.4.500.202204252159'>
+      <properties size='1'>
+        <property name='download.size' value='1103007'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.contenttype' version='3.8.100.v20210910-0640'>
+      <properties size='1'>
+        <property name='download.size' value='102416'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.resources.editor.ide' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='71164'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ltk.ui.refactoring' version='3.12.100.v20220329-1353'>
+      <properties size='1'>
+        <property name='download.size' value='479996'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui' version='3.201.0.v20220124-1108'>
+      <properties size='1'>
+        <property name='download.size' value='442929'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.launch' version='10.3.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='201525'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.search' version='3.14.100.v20220120-1549'>
+      <properties size='1'>
+        <property name='download.size' value='501720'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.navigator.resources' version='3.8.400.v20220203-1803'>
+      <properties size='1'>
+        <property name='download.size' value='176425'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.core' version='1.18.4.20220208-0831'>
+      <properties size='1'>
+        <property name='download.size' value='649462'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.validation' version='1.2.801.v202007142017'>
+      <properties size='1'>
+        <property name='download.size' value='431348'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.ui' version='3.9.300.v20220420-1133'>
+      <properties size='1'>
+        <property name='download.size' value='1488758'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fdfcal.common' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='17642'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.model.edit' version='1.18.2.20211002-1029'>
+      <properties size='1'>
+        <property name='download.size' value='429683'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.launcher.gtk.linux.x86_64' version='1.2.500.v20220509-0833'>
+      <properties size='1'>
+        <property name='download.size' value='88055'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.identity' version='3.9.402.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='65744'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.platform.branding' version='10.7.0.202204131742'>
+      <properties size='1'>
+        <property name='download.size' value='23435'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.lucene.core' version='8.4.1.v20200122-1459'>
+      <properties size='1'>
+        <property name='download.size' value='3487768'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.edit' version='2.17.0.v20220201-1551'>
+      <properties size='1'>
+        <property name='download.size' value='303533'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.w3c.dom.events' version='3.0.0.draft20060413_v201105210656'>
+      <properties size='1'>
+        <property name='download.size' value='15720'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.swt' version='0.16.500.v20220506-1520'>
+      <properties size='1'>
+        <property name='download.size' value='151188'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.core' version='7.4.200.202205302218'>
+      <properties size='1'>
+        <property name='download.size' value='6249817'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.ui' version='7.3.300.202205131407'>
+      <properties size='1'>
+        <property name='download.size' value='6481783'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.lfs.server' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='50391'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.libs' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='10176511'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.bidi' version='1.4.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='51956'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.parser' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='94603'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.discovery' version='1.2.0.v20210315-2042'>
+      <properties size='1'>
+        <property name='download.size' value='38399'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.annotation' version='1.3.5.v20200909-1856'>
+      <properties size='1'>
+        <property name='download.size' value='47385'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.contexts' version='1.10.0.v20220430-0424'>
+      <properties size='1'>
+        <property name='download.size' value='56914'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.gdl.validator.ui' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='4744'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.core.linux' version='6.0.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='17375'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.ecore' version='2.27.0.v20220426-0617'>
+      <properties size='1'>
+        <property name='download.size' value='1324936'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.widgets' version='1.3.0.v20210621-1136'>
+      <properties size='1'>
+        <property name='download.size' value='13615'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.tukaani.xz' version='1.9.0.v20210624-1259'>
+      <properties size='1'>
+        <property name='download.size' value='134541'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.sun.xml.bind' version='2.3.3.v20201118-1818'>
+      <properties size='1'>
+        <property name='download.size' value='1206296'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.pde.ui' version='3.13.500.v20220531-1442'>
+      <properties size='1'>
+        <property name='download.size' value='4772370'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.sun.jna.platform' version='5.8.0.v20210406-1004'>
+      <properties size='1'>
+        <property name='download.size' value='1478973'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.model.workbench' version='2.2.100.v20220331-0744'>
+      <properties size='1'>
+        <property name='download.size' value='404797'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di.extensions.supplier' version='0.16.300.v20220503-2248'>
+      <properties size='1'>
+        <property name='download.size' value='41448'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.diagram.elk' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='73628'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.native' version='10.7.0.202206081808'>
+      <properties size='1'>
+        <property name='download.size' value='21686'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.publisher' version='1.7.100.v20220420-1427'>
+      <properties size='1'>
+        <property name='download.size' value='104340'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.common' version='2.25.0.v20220325-0806'>
+      <properties size='1'>
+        <property name='download.size' value='378249'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.core5.httpcore5' version='5.1.2.v20211217-1500'>
+      <properties size='1'>
+        <property name='download.size' value='930705'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.urischeme' version='1.2.100.v20211001-1648'>
+      <properties size='1'>
+        <property name='download.size' value='53150'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.transcoder' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='146635'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.util' version='1.9.1.v20180703-1553'>
+      <properties size='1'>
+        <property name='download.size' value='147160'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.artifact.repository' version='1.4.500.v20220420-1427'>
+      <properties size='1'>
+        <property name='download.size' value='173565'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.lang' version='2.6.0.v20220406-2305'>
+      <properties size='1'>
+        <property name='download.size' value='308187'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.xml.ui' version='1.2.600.v202102222242'>
+      <properties size='1'>
+        <property name='download.size' value='1053027'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.anim' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='530508'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.jasper.glassfish' version='2.2.2.v201501141630'>
+      <properties size='1'>
+        <property name='download.size' value='2473000'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.awt.util' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='456365'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.repository.tools' version='2.3.100.v20220504-1755'>
+      <properties size='1'>
+        <property name='download.size' value='259030'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.update.configurator' version='3.4.800.v20210415-1314'>
+      <properties size='1'>
+        <property name='download.size' value='96319'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtend.lib.macro' version='2.27.0.v20220530-0353'>
+      <properties size='1'>
+        <property name='download.size' value='79738'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='lpg.runtime.java' version='2.0.17.v201004271640'>
+      <properties size='1'>
+        <property name='download.size' value='115119'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.providers.ide' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='24438'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.google.gson' version='2.8.9.v20220111-1409'>
+      <properties size='1'>
+        <property name='download.size' value='286610'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.aopalliance' version='1.0.0.v20220404-1927'>
+      <properties size='1'>
+        <property name='download.size' value='14506'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.ui' version='3.4.200.202205060838'>
+      <properties size='1'>
+        <property name='download.size' value='137449'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.ui' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='95660'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.platform.doc.user' version='4.24.0.v20220530-1438'>
+      <properties size='1'>
+        <property name='download.size' value='5537326'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.i18n' version='1.9.1.v20180227-1645'>
+      <properties size='1'>
+        <property name='download.size' value='24036'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.core.linux.x86_64' version='6.0.600.202206081808'>
+      <properties size='1'>
+        <property name='download.size' value='25778'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.ecore.edit' version='2.13.0.v20190822-1451'>
+      <properties size='1'>
+        <property name='download.size' value='189883'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.project.facet.core' version='1.4.402.v202111212041'>
+      <properties size='1'>
+        <property name='download.size' value='378664'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.services.properties' version='1.9.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='77987'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fgf.ui.model' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='253267'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.compress' version='1.21.0.v20211103-2100'>
+      <properties size='1'>
+        <property name='download.size' value='1085946'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.bosch.fsp.fcal.common.feature' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='887'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.rcp' version='4.24.0.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='13217'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.printing' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='92244'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.alg.mrtree' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='108356'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.native.serial' version='1.2.600.202206081808'>
+      <properties size='1'>
+        <property name='download.size' value='175481'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.build.gcc.ui' version='1.1.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='47356'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.core.manipulation' version='1.16.100.v20220513-2002'>
+      <properties size='1'>
+        <property name='download.size' value='2033741'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.maven.runtime' version='1.18.3.20220227-1319'>
+      <properties size='1'>
+        <property name='download.size' value='5221662'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.externaltools' version='1.2.200.v20220125-2302'>
+      <properties size='1'>
+        <property name='download.size' value='43674'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.publisher.eclipse' version='1.4.100.v20220420-1427'>
+      <properties size='1'>
+        <property name='download.size' value='248170'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.jface' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='11025'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.gnu.dsf' version='10.7.0.202205110149'>
+      <properties size='1'>
+        <property name='download.size' value='21453'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.platform' version='4.24.0.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='22991'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.inject' version='1.0.0.v20220405-0441'>
+      <properties size='1'>
+        <property name='download.size' value='33185'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.util.gui' version='1.9.1.v20190730-1743'>
+      <properties size='1'>
+        <property name='download.size' value='205178'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf' version='3.10.0.v20210925-0032'>
+      <properties size='1'>
+        <property name='download.size' value='131041'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.jsoncdb.core' version='1.3.0.202206081803'>
+      <properties size='1'>
+        <property name='download.size' value='110673'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.engine' version='3.7.11.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='208999'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.debug.core' version='8.7.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='339776'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.workbench.texteditor' version='3.16.500.v20220331-0848'>
+      <properties size='1'>
+        <property name='download.size' value='705247'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench3' version='0.16.0.v20210619-0956'>
+      <properties size='1'>
+        <property name='download.size' value='21589'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.yaml.snakeyaml' version='1.27.0.v20201111-1638'>
+      <properties size='1'>
+        <property name='download.size' value='333092'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.jdt' version='1.18.3.20211112-0847'>
+      <properties size='1'>
+        <property name='download.size' value='157594'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.render' version='1.7.2.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='120877'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.images.epl' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='21852'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.common.ui' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='292725'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.xsd.core' version='1.2.100.v202008180353'>
+      <properties size='1'>
+        <property name='download.size' value='81756'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.css.swt.theme' version='0.13.100.v20220310-1056'>
+      <properties size='1'>
+        <property name='download.size' value='28781'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.w3c.dom.svg' version='1.1.0.v201011041433'>
+      <properties size='1'>
+        <property name='download.size' value='97545'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.gdb.ui' version='7.1.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='15704'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.runtime' version='3.25.0.v20220506-1157'>
+      <properties size='1'>
+        <property name='download.size' value='73597'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.clipboard.core' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='112653'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.client5.httpclient5' version='5.1.2.v20211217-1500'>
+      <properties size='1'>
+        <property name='download.size' value='862816'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.emf.xpath' version='0.3.0.v20210722-1426'>
+      <properties size='1'>
+        <property name='download.size' value='52257'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.pde.core' version='3.15.200.v20220527-1237'>
+      <properties size='1'>
+        <property name='download.size' value='1418147'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.monitoring' version='1.2.200.v20220429-1040'>
+      <properties size='1'>
+        <property name='download.size' value='61343'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.core.feature' version='1.6.1400.v20220518-1326'>
+      <properties size='1'>
+        <property name='download.size' value='22031'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.mwe.core' version='1.7.0.v20220519-1115'>
+      <properties size='1'>
+        <property name='download.size' value='198636'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.swt' version='3.120.0.v20220530-1036'>
+      <properties size='1'>
+        <property name='download.size' value='19237'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.sse.core' version='1.2.700.v202112071542'>
+      <properties size='1'>
+        <property name='download.size' value='489715'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.user.ui' version='2.4.1600.v20220518-1326'>
+      <properties size='1'>
+        <property name='download.size' value='21239'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.http.apache' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='27776'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.jxpath' version='1.3.0.v200911051830'>
+      <properties size='1'>
+        <property name='download.size' value='325431'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.filesystem' version='1.9.400.v20220419-0658'>
+      <properties size='1'>
+        <property name='download.size' value='71528'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui.discovery' version='1.2.300.v20210813-0655'>
+      <properties size='1'>
+        <property name='download.size' value='160234'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.osgi.services' version='3.10.200.v20210723-0643'>
+      <properties size='1'>
+        <property name='download.size' value='129436'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.sun.jna' version='5.8.0.v20210503-0343'>
+      <properties size='1'>
+        <property name='download.size' value='1766078'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.touchpoint.eclipse' version='2.3.200.v20220503-2330'>
+      <properties size='1'>
+        <property name='download.size' value='135114'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.slf4j.api' version='1.7.30.v20200204-2150'>
+      <properties size='1'>
+        <property name='download.size' value='53068'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.net' version='1.4.0.v20210426-0838'>
+      <properties size='1'>
+        <property name='download.size' value='46321'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.osgi.compatibility.state' version='1.2.600.v20220207-1403'>
+      <properties size='1'>
+        <property name='download.size' value='255385'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.discovery' version='1.18.1.20211002-1029'>
+      <properties size='1'>
+        <property name='download.size' value='75195'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.swt.gtk' version='1.1.100.v20210108-1832'>
+      <properties size='1'>
+        <property name='download.size' value='10994'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.commands' version='1.0.100.v20211204-1536'>
+      <properties size='1'>
+        <property name='download.size' value='26546'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.filebuffers' version='3.7.200.v20220202-1008'>
+      <properties size='1'>
+        <property name='download.size' value='118370'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.codegen' version='2.22.0.v20210420-0623'>
+      <properties size='1'>
+        <property name='download.size' value='370640'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.event' version='1.6.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='34132'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.base' version='4.3.700.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='444876'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.common.config' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='9421'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface.notifications' version='0.5.0.v20220401-0716'>
+      <properties size='1'>
+        <property name='download.size' value='31832'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.diagram.ui' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='5950172'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench' version='1.13.100.v20211019-0756'>
+      <properties size='1'>
+        <property name='download.size' value='266625'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtext.xbase.lib' version='2.27.0.v20220530-0353'>
+      <properties size='1'>
+        <property name='download.size' value='166252'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.jetty' version='3.8.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='29862'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.felix.gogo.shell' version='1.1.4.v20210111-1007'>
+      <properties size='1'>
+        <property name='download.size' value='71000'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui' version='1.9.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='1220057'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.mwe2.launch' version='2.13.0.v20220519-1115'>
+      <properties size='1'>
+        <property name='download.size' value='24507'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.mwe2.runtime' version='2.13.0.v20220519-1115'>
+      <properties size='1'>
+        <property name='download.size' value='16795'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.io' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='210690'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.sshd.sftp' version='2.8.0.v20211227-1750'>
+      <properties size='1'>
+        <property name='download.size' value='395535'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xalan' version='2.7.2.v20201124-1837'>
+      <properties size='1'>
+        <property name='download.size' value='3279565'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.databinding.beans' version='1.8.0.v20210619-1111'>
+      <properties size='1'>
+        <property name='download.size' value='95149'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.updatechecker' version='1.3.0.v20210315-2228'>
+      <properties size='1'>
+        <property name='download.size' value='18625'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jem.util' version='2.1.300.v202103232321'>
+      <properties size='1'>
+        <property name='download.size' value='118808'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.jobs' version='3.13.0.v20220512-1935'>
+      <properties size='1'>
+        <property name='download.size' value='111869'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.e4.rcp' version='4.24.0.v20220530-1036'>
+      <properties size='1'>
+        <property name='download.size' value='23450'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.net' version='1.3.1200.v20220312-1450'>
+      <properties size='1'>
+        <property name='download.size' value='48759'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.frameworkadmin' version='2.2.0.v20210315-2042'>
+      <properties size='1'>
+        <property name='download.size' value='36929'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.cheatsheets' version='3.7.300.v20210507-0822'>
+      <properties size='1'>
+        <property name='download.size' value='388099'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.emf.tx' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='11698'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.uriresolver' version='1.3.0.v202007161535'>
+      <properties size='1'>
+        <property name='download.size' value='49967'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.sun.el' version='2.2.0.v201303151357'>
+      <properties size='1'>
+        <property name='download.size' value='141279'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.util' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='147801'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.profiler' version='3.7.11.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='38098'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.app' version='1.6.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='91280'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.simpleconfigurator' version='1.4.0.v20210315-2228'>
+      <properties size='1'>
+        <property name='download.size' value='46575'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.common.acceleo.mtl' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='73229'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.io' version='2.8.0.v20210415-0900'>
+      <properties size='1'>
+        <property name='download.size' value='309789'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.fx.osgi' version='3.7.0.202010120720'>
+      <properties size='1'>
+        <property name='download.size' value='47342'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.design.ui' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='34641151'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.workbench' version='3.125.100.v20220524-1304'>
+      <properties size='1'>
+        <property name='download.size' value='3657275'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.junit' version='4.13.2.v20211018-1956'>
+      <properties size='1'>
+        <property name='download.size' value='431891'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='net.i2p.crypto.eddsa' version='0.3.0.v20220506-1020'>
+      <properties size='1'>
+        <property name='download.size' value='91078'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.databinding' version='1.6.0.v20220516-1117'>
+      <properties size='1'>
+        <property name='download.size' value='94625'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.ide' version='3.19.0.v20220511-1638'>
+      <properties size='1'>
+        <property name='download.size' value='2526469'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jsch.ui' version='1.4.100.v20210917-1201'>
+      <properties size='1'>
+        <property name='download.size' value='95951'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.alg.common' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='226268'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.security' version='1.3.900.v20220108-1321'>
+      <properties size='1'>
+        <property name='download.size' value='115927'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.ext' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='23329'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.emf.ecore' version='2.28.0.v20220426-0617'>
+      <properties size='1'>
+        <property name='download.size' value='21447'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.make.core' version='7.5.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='476815'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.launchbar.ui' version='2.4.500.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='93351'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.swt' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='11717'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.pde.launching' version='3.10.0.v20220515-1944'>
+      <properties size='1'>
+        <property name='download.size' value='143917'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.script' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='39962'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.launching' version='3.19.600.v20220409-1932'>
+      <properties size='1'>
+        <property name='download.size' value='577350'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.w3c.dom.smil' version='1.0.1.v200903091627'>
+      <properties size='1'>
+        <property name='download.size' value='21737'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.properties' version='1.8.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='220983'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.expressions' version='3.8.100.v20210910-0640'>
+      <properties size='1'>
+        <property name='download.size' value='94334'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.core.ui' version='1.19.0.20220206-1032'>
+      <properties size='1'>
+        <property name='download.size' value='732355'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.operations' version='2.6.0.v20210315-2228'>
+      <properties size='1'>
+        <property name='download.size' value='75836'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.databinding.observable' version='1.12.0.v20211231-1006'>
+      <properties size='1'>
+        <property name='download.size' value='320507'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.epl' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='8330'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.antlr.runtime' version='4.7.2.v20200218-0804'>
+      <properties size='1'>
+        <property name='download.size' value='362799'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.ui.cxx' version='3.6.100.202204261256'>
+      <properties size='1'>
+        <property name='download.size' value='32167'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.ide.application' version='1.4.400.v20220502-1523'>
+      <properties size='1'>
+        <property name='download.size' value='115790'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.help' version='2.3.1000.v20220607-0700'>
+      <properties size='1'>
+        <property name='download.size' value='21875'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.cli' version='1.4.0.v20200417-1444'>
+      <properties size='1'>
+        <property name='download.size' value='65773'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.filesystem.linux.x86_64' version='1.2.300.v20180828-0158'>
+      <properties size='1'>
+        <property name='download.size' value='11589'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.registry' version='3.11.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='199070'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.gdb' version='10.7.0.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='21388'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.console' version='1.2.0.v20210315-2042'>
+      <properties size='1'>
+        <property name='download.size' value='28724'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.launching' version='1.18.0.20220202-1957'>
+      <properties size='1'>
+        <property name='download.size' value='99711'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.core' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='116953'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.w3c.css.sac' version='1.3.1.v200903091627'>
+      <properties size='1'>
+        <property name='download.size' value='36448'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.bouncycastle.bcpg' version='1.70.0.v20220507-1208'>
+      <properties size='1'>
+        <property name='download.size' value='369599'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.action' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='104064'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.frameworks' version='1.2.202.v202108200212'>
+      <properties size='1'>
+        <property name='download.size' value='124158'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.filetransfer' version='5.1.102.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='53781'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.bosch.fsp.platform.feature' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='5184'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ui' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='1472889'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui.sdk.scheduler' version='1.5.300.v20211214-1242'>
+      <properties size='1'>
+        <property name='download.size' value='105921'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.constants' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='20827'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.gnu.debug' version='10.7.0.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='21420'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.ant' version='1.10.12.v20211102-1452'>
+      <properties size='1'>
+        <property name='download.size' value='3098867'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.eef.core' version='2.1.5.202008270808'>
+      <properties size='1'>
+        <property name='download.size' value='86826'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.properties.defaultrules' version='7.0.1.202205300817'>
+      <properties size='1'>
+        <property name='download.size' value='17171'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.util.promise' version='1.2.0.202109301733'>
+      <properties size='1'>
+        <property name='download.size' value='83400'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.jcraft.jsch' version='0.1.55.v20190404-1902'>
+      <properties size='1'>
+        <property name='download.size' value='304961'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.xml' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='46913'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.workbench.addons.swt' version='1.4.400.v20211102-0453'>
+      <properties size='1'>
+        <property name='download.size' value='120980'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.model' version='3.7.11.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='165360'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.ui' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='4080984'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.jsp.jasper.registry' version='1.2.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='12916'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.fx.runtime.min.feature' version='3.7.0.202010120720'>
+      <properties size='1'>
+        <property name='download.size' value='17437'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.services' version='1.9.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='102569'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.paho.client.mqttv3' version='1.2.5'>
+      <properties size='1'>
+        <property name='download.size' value='241860'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro' version='3.6.500.v20220317-1346'>
+      <properties size='1'>
+        <property name='download.size' value='352982'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.dom' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='206833'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.security' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='121474'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.launcher' version='1.6.400.v20210924-0641'>
+      <properties size='1'>
+        <property name='download.size' value='53913'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.servlet' version='1.7.200.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='240153'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.junit.core' version='3.11.300.v20220317-1517'>
+      <properties size='1'>
+        <property name='download.size' value='180690'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.felix.gogo.runtime' version='1.1.4.v20210111-1007'>
+      <properties size='1'>
+        <property name='download.size' value='225008'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.draw2d.ui.render' version='1.7.1.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='50465'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.dialogs' version='1.3.200.v20211210-1500'>
+      <properties size='1'>
+        <property name='download.size' value='58087'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.databinding' version='1.11.0.v20220118-1028'>
+      <properties size='1'>
+        <property name='download.size' value='294720'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='865277'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.eclipse.custom.epl' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='11722'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.managedbuilder.headlessbuilderapp' version='1.0.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='19141'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.gef.ui' version='1.7.1.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='104084'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.build.gcc.core' version='1.1.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='43536'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.diagram.formatdata' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='60720'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.ui.launchview' version='1.0.200.v20220308-0315'>
+      <properties size='1'>
+        <property name='download.size' value='88070'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.common' version='3.16.100.v20220315-2327'>
+      <properties size='1'>
+        <property name='download.size' value='148024'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.genericeditor.diff.extension' version='1.1.0.v20210426-0951'>
+      <properties size='1'>
+        <property name='download.size' value='16638'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.gef' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='18440'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.felix.scr' version='2.1.24.v20200924-1939'>
+      <properties size='1'>
+        <property name='download.size' value='421820'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.junit' version='3.14.100.v20220411-0722'>
+      <properties size='1'>
+        <property name='download.size' value='540893'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.managedbuilder.gnu.ui' version='8.4.300.202205051013'>
+      <properties size='1'>
+        <property name='download.size' value='58597'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.services' version='1.5.0.v20210115-1333'>
+      <properties size='1'>
+        <property name='download.size' value='24897'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.dsf' version='2.11.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='354743'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.extensionlocation' version='1.4.100.v20220213-0541'>
+      <properties size='1'>
+        <property name='download.size' value='36487'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface' version='3.26.0.v20220513-0449'>
+      <properties size='1'>
+        <property name='download.size' value='1165749'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.emf' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='19828'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.provider.filetransfer.ssl' version='1.0.201.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='9924'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.simpleconfigurator.manipulator' version='2.2.0.v20210315-2228'>
+      <properties size='1'>
+        <property name='download.size' value='26976'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.directorywatcher' version='1.3.0.v20210316-1209'>
+      <properties size='1'>
+        <property name='download.size' value='31783'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help' version='3.9.100.v20210721-0601'>
+      <properties size='1'>
+        <property name='download.size' value='276732'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.parser' version='3.7.11.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='370429'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.core' version='2.9.100.v20220310-1733'>
+      <properties size='1'>
+        <property name='download.size' value='78791'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.debug' version='3.19.200.v20220430-1851'>
+      <properties size='1'>
+        <property name='download.size' value='932667'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.google.inject' version='5.0.1.v20210324-2015'>
+      <properties size='1'>
+        <property name='download.size' value='822072'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.editor.xml' version='1.18.3.20220122-2204'>
+      <properties size='1'>
+        <property name='download.size' value='99232'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.logger' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='5595'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro.quicklinks' version='1.1.100.v20210315-0954'>
+      <properties size='1'>
+        <property name='download.size' value='24029'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.ui.properties' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='64396'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.bridge' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='745658'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.reconciler.dropins' version='1.4.100.v20211217-1131'>
+      <properties size='1'>
+        <property name='download.size' value='51798'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.dsf.gdb.ui' version='2.7.500.202205060838'>
+      <properties size='1'>
+        <property name='download.size' value='935792'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.maven.runtime.slf4j.simple' version='1.18.1.20211008-0657'>
+      <properties size='1'>
+        <property name='download.size' value='25985'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.properties.ext.widgets.reference' version='7.0.1.202205300817'>
+      <properties size='1'>
+        <property name='download.size' value='43528'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.core' version='3.19.100.v20220324-0630'>
+      <properties size='1'>
+        <property name='download.size' value='407415'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ocl.ecore' version='3.17.0.v20220309-0840'>
+      <properties size='1'>
+        <property name='download.size' value='393044'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.repository' version='2.6.100.v20220422-1806'>
+      <properties size='1'>
+        <property name='download.size' value='178609'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.bosch.fsp.java.codegen.feature' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='768'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='13493'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.compare.core' version='3.7.0.v20220513-0551'>
+      <properties size='1'>
+        <property name='download.size' value='69066'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.intro.universal' version='3.4.200.v20210409-1747'>
+      <properties size='1'>
+        <property name='download.size' value='2195672'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.views.properties.tabbed' version='3.9.100.v20201223-1348'>
+      <properties size='1'>
+        <property name='download.size' value='109722'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.services.action' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='123351'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.services' version='2.3.200.v20220513-1235'>
+      <properties size='1'>
+        <property name='download.size' value='71320'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.design' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='130351'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.touchpoint.natives' version='1.4.400.v20220506-1821'>
+      <properties size='1'>
+        <property name='download.size' value='88325'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.preferences' version='3.10.0.v20220503-1634'>
+      <properties size='1'>
+        <property name='download.size' value='137202'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.eef' version='2.1.5.202008270808'>
+      <properties size='1'>
+        <property name='download.size' value='218324'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.util.function' version='1.2.0.202109301733'>
+      <properties size='1'>
+        <property name='download.size' value='23641'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.emf' version='1.2.700.v202007161535'>
+      <properties size='1'>
+        <property name='download.size' value='234547'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.osgi' version='3.18.0.v20220516-2155'>
+      <properties size='1'>
+        <property name='download.size' value='1534160'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.console' version='3.11.200.v20220324-0630'>
+      <properties size='1'>
+        <property name='download.size' value='213467'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.alg.disco' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='76885'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.updatesite' version='1.2.300.v20220420-1427'>
+      <properties size='1'>
+        <property name='download.size' value='102924'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.draw2d.ui.render.awt' version='1.10.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='203049'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.ui' version='3.26.100.v20220516-1138'>
+      <properties size='1'>
+        <property name='download.size' value='11719565'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.e3' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='9678'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.navigator' version='3.10.200.v20211009-1706'>
+      <properties size='1'>
+        <property name='download.size' value='433260'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.type.core' version='1.9.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='194855'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.tools.templates.freemarker' version='1.2.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='24951'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.tools.templates.ui' version='1.3.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='48167'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.server' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='774378'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.console' version='1.4.500.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='132109'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.text' version='3.12.100.v20220506-1404'>
+      <properties size='1'>
+        <property name='download.size' value='300596'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di' version='1.8.200.v20220512-1957'>
+      <properties size='1'>
+        <property name='download.size' value='53731'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.views' version='3.11.100.v20210816-0811'>
+      <properties size='1'>
+        <property name='download.size' value='108107'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.provider.filetransfer' version='3.2.800.v20220215-0126'>
+      <properties size='1'>
+        <property name='download.size' value='132217'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.archive' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='28314'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.bouncycastle.bcprov' version='1.70.0.v20220507-1208'>
+      <properties size='1'>
+        <property name='download.size' value='5850436'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.director.app' version='1.2.100.v20211220-1825'>
+      <properties size='1'>
+        <property name='download.size' value='59467'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.ecore.change' version='2.14.0.v20190528-0725'>
+      <properties size='1'>
+        <property name='download.size' value='91496'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='2982162'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.feature.model.ui' version='8.5.0.202510310528'>
+      <properties size='1'>
+        <property name='download.size' value='110379'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf' version='2.8.0.v20180706-1146'>
+      <properties size='1'>
+        <property name='download.size' value='15009'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.codec' version='1.14.0.v20200818-1422'>
+      <properties size='1'>
+        <property name='download.size' value='376432'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.objectweb.asm' version='9.3.0.v20220409-0157'>
+      <properties size='1'>
+        <property name='download.size' value='136049'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui.importexport' version='1.3.300.v20220329-1456'>
+      <properties size='1'>
+        <property name='download.size' value='132692'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.core' version='4.1.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='156050'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.engine' version='2.7.400.v20220329-1456'>
+      <properties size='1'>
+        <property name='download.size' value='224083'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.debug.ui' version='3.12.700.v20220513-0809'>
+      <properties size='1'>
+        <property name='download.size' value='1742537'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.icu' version='67.1.0.v20200706-1749'>
+      <properties size='1'>
+        <property name='download.size' value='13569732'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.dsf.gdb' version='6.6.0.202205110149'>
+      <properties size='1'>
+        <property name='download.size' value='1989860'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.genericeditor' version='1.2.200.v20211217-1247'>
+      <properties size='1'>
+        <property name='download.size' value='156412'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ltk.core.refactoring' version='3.12.200.v20220502-1514'>
+      <properties size='1'>
+        <property name='download.size' value='349499'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.gnu.build' version='10.7.0.202205051013'>
+      <properties size='1'>
+        <property name='download.size' value='21479'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.alg.layered' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='1158875'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ecore.extender' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='96237'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.ui' version='1.2.100.v202101112327'>
+      <properties size='1'>
+        <property name='download.size' value='155856'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.security.linux' version='1.0.200.v20210616-0726'>
+      <properties size='1'>
+        <property name='download.size' value='23947'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.archetype.common' version='1.18.1.20211011-2139'>
+      <properties size='1'>
+        <property name='download.size' value='2016052'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.fcal.product' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='2563641'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.ssh.apache' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='217985'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.draw2d' version='3.10.100.201606061308'>
+      <properties size='1'>
+        <property name='download.size' value='616652'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.css.core' version='0.13.200.v20211022-1402'>
+      <properties size='1'>
+        <property name='download.size' value='219020'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.metadata' version='2.6.200.v20220324-1313'>
+      <properties size='1'>
+        <property name='download.size' value='368909'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.sat4j.core' version='2.3.6.v20201214'>
+      <properties size='1'>
+        <property name='download.size' value='439860'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='jakarta.servlet-api' version='4.0.0'>
+      <properties size='1'>
+        <property name='download.size' value='82973'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.css' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='362073'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.acceleo.annotations' version='7.0.0.202102190929'>
+      <properties size='1'>
+        <property name='download.size' value='12269'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javaewah' version='1.1.13.v20211029-0839'>
+      <properties size='1'>
+        <property name='download.size' value='187008'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='jakarta.xml.bind' version='2.3.3.v20201118-1818'>
+      <properties size='1'>
+        <property name='download.size' value='136547'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.doc' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='4788371'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.sshd.osgi' version='2.8.0.v20211227-1750'>
+      <properties size='1'>
+        <property name='download.size' value='1920966'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.base' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='31901'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.core5.httpcore5-h2' version='5.1.2.v20211217-1500'>
+      <properties size='1'>
+        <property name='download.size' value='259149'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.mwe.utils' version='1.7.0.v20220519-1115'>
+      <properties size='1'>
+        <property name='download.size' value='41156'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.debug.ui' version='3.16.100.v20220526-0826'>
+      <properties size='1'>
+        <property name='download.size' value='3116530'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.freemarker' version='2.3.22.v20160210-1233'>
+      <properties size='1'>
+        <property name='download.size' value='1385723'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.i18n' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='24069'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.core.feature' version='1.6.1.v20211005-1944'>
+      <properties size='1'>
+        <property name='download.size' value='20234'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.metadata.repository' version='1.4.100.v20220329-1456'>
+      <properties size='1'>
+        <property name='download.size' value='135869'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.ui' version='4.4.0.v20220411-0938'>
+      <properties size='1'>
+        <property name='download.size' value='547994'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.launchbar.core' version='2.4.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='84509'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.commons.logging' version='1.2.0.v20180409-1502'>
+      <properties size='1'>
+        <property name='download.size' value='73163'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.printing.render' version='1.8.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='94276'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.antlr.runtime' version='3.2.0.v201101311130'>
+      <properties size='1'>
+        <property name='download.size' value='213045'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.doc.user' version='5.4.1200.202204131742'>
+      <properties size='1'>
+        <property name='download.size' value='15647048'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.feature' version='3.14.1800.v20220215-0126'>
+      <properties size='1'>
+        <property name='download.size' value='28503'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xsd' version='2.18.0.v20220312-1031'>
+      <properties size='1'>
+        <property name='download.size' value='1007128'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.lucene.analyzers-smartcn' version='8.4.1.v20200122-1459'>
+      <properties size='1'>
+        <property name='download.size' value='3614528'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.bosch.fsp.cpp.codegen.feature' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='1245'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.common.interpreter' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='21032'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.action.ide' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='40111'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.core' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='570867'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.notation' version='1.10.0.202004160913'>
+      <properties size='1'>
+        <property name='download.size' value='396017'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt' version='10.7.0.202204131742'>
+      <properties size='1'>
+        <property name='download.size' value='42383'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.ui.di' version='1.4.0.v20210621-1133'>
+      <properties size='1'>
+        <property name='download.size' value='16799'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.servlet.jsp' version='2.2.0.v201112011158'>
+      <properties size='1'>
+        <property name='download.size' value='111087'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui' version='1.8.1.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='263232'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.ui.resources.editor' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='126673'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtend.typesystem.emf' version='2.2.0.v201605260315'>
+      <properties size='1'>
+        <property name='download.size' value='65909'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.forms' version='3.11.300.v20211022-1451'>
+      <properties size='1'>
+        <property name='download.size' value='338041'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.transaction' version='1.9.1.201805140824'>
+      <properties size='1'>
+        <property name='download.size' value='173186'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.diagram.core' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='136628'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.constants' version='1.9.1.v20180227-1645'>
+      <properties size='1'>
+        <property name='download.size' value='20819'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt.platform' version='10.7.0.202206081808'>
+      <properties size='1'>
+        <property name='download.size' value='21916'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.team.core' version='3.9.400.v20220511-1440'>
+      <properties size='1'>
+        <property name='download.size' value='410642'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.core.net.linux' version='1.0.100.v20220111-1854'>
+      <properties size='1'>
+        <property name='download.size' value='14771'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.flatpak.launcher' version='1.0.400.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='40994'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.codegen' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='144804'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.felix.gogo.command' version='1.1.2.v20210111-1007'>
+      <properties size='1'>
+        <property name='download.size' value='53843'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.gvt' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='213041'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface.text' version='3.20.100.v20220516-0819'>
+      <properties size='1'>
+        <property name='download.size' value='1084341'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.properties.core' version='7.0.1.202205300817'>
+      <properties size='1'>
+        <property name='download.size' value='171541'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.checkers.ui' version='3.3.100.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='70707'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.sse.ui' version='1.7.400.v202204091445'>
+      <properties size='1'>
+        <property name='download.size' value='1104291'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.java.codegen' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='16367531'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.workspace.cli' version='0.3.1'>
+      <properties size='1'>
+        <property name='download.size' value='15936'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ant.launching' version='1.3.300.v20220408-0629'>
+      <properties size='1'>
+        <property name='download.size' value='164949'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.common.ui' version='2.20.0.v20220226-1304'>
+      <properties size='1'>
+        <property name='download.size' value='167533'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.ext.awt' version='1.9.1.v20190730-1743'>
+      <properties size='1'>
+        <property name='download.size' value='452768'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jsch.core' version='1.3.900.v20200422-1935'>
+      <properties size='1'>
+        <property name='download.size' value='41711'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtext' version='2.27.0.v20220530-0355'>
+      <properties size='1'>
+        <property name='download.size' value='2748791'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.xml' version='1.4.1.v20220503-2331'>
+      <properties size='1'>
+        <property name='download.size' value='347578'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.util.measurement' version='1.0.2.201802012109'>
+      <properties size='1'>
+        <property name='download.size' value='26354'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.edit.ui' version='2.21.0.v20220226-1304'>
+      <properties size='1'>
+        <property name='download.size' value='355249'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.checkers' version='3.4.200.202206031330'>
+      <properties size='1'>
+        <property name='download.size' value='164344'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.emf.edit' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='16420'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.gpg.bc' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='67686'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.elk.core.service' version='0.7.1'>
+      <properties size='1'>
+        <property name='download.size' value='58807'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.http.registry' version='1.3.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='48746'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xpand' version='2.2.0.v201605260315'>
+      <properties size='1'>
+        <property name='download.size' value='234190'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ant.ui' version='3.8.200.v20220214-2001'>
+      <properties size='1'>
+        <property name='download.size' value='1091271'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.svggen' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='252052'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di.annotations' version='1.7.100.v20210910-0640'>
+      <properties size='1'>
+        <property name='download.size' value='12285'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.validation.ui' version='1.2.601.v202007142017'>
+      <properties size='1'>
+        <property name='download.size' value='165928'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.environment' version='1.0.401.v202007142017'>
+      <properties size='1'>
+        <property name='download.size' value='50855'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.csu.emf4cpp.generator' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='347376'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.common' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='264824'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.sat4j.pb' version='2.3.6.v20201214'>
+      <properties size='1'>
+        <property name='download.size' value='443025'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.validation' version='1.8.0.202008210805'>
+      <properties size='1'>
+        <property name='download.size' value='413384'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.garbagecollector' version='1.2.0.v20210316-1209'>
+      <properties size='1'>
+        <property name='download.size' value='25411'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtend' version='2.2.0.v201605260315'>
+      <properties size='1'>
+        <property name='download.size' value='547911'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.pde.build' version='3.11.200.v20220503-0921'>
+      <properties size='1'>
+        <property name='download.size' value='503018'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.common.ui.printing' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='15163'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.dsf.ui' version='2.6.500.202205071814'>
+      <properties size='1'>
+        <property name='download.size' value='1508086'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.director' version='2.5.300.v20220421-0708'>
+      <properties size='1'>
+        <property name='download.size' value='113234'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.externaltools' version='3.5.100.v20210812-1118'>
+      <properties size='1'>
+        <property name='download.size' value='144292'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.cpp.codegen.ui' version='8.5.0.202510310549'>
+      <properties size='1'>
+        <property name='download.size' value='19156'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.egit.core' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='641517'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xmlgraphics' version='2.6.0.v20210409-0748'>
+      <properties size='1'>
+        <property name='download.size' value='720699'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.service.prefs' version='1.1.2.202109301733'>
+      <properties size='1'>
+        <property name='download.size' value='20165'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.managedbuilder.ui' version='9.3.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='536625'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.common.acceleo.aql' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='37015'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.util' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='561299'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.editors' version='3.14.300.v20210913-0815'>
+      <properties size='1'>
+        <property name='download.size' value='633636'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='javax.el' version='2.2.0.v201303151357'>
+      <properties size='1'>
+        <property name='download.size' value='58205'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.eef.common' version='2.1.5.202008270808'>
+      <properties size='1'>
+        <property name='download.size' value='28491'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.help.webapp' version='3.10.700.v20220510-1941'>
+      <properties size='1'>
+        <property name='download.size' value='756355'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.lucene.analyzers-common' version='8.4.1.v20200122-1459'>
+      <properties size='1'>
+        <property name='download.size' value='1756190'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jgit.lfs' version='6.2.0.202206071550-r'>
+      <properties size='1'>
+        <property name='download.size' value='79426'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.junit.runtime' version='3.6.100.v20210708-1502'>
+      <properties size='1'>
+        <property name='download.size' value='58547'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.bosch.fsp.interfacerepositorytool.client' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='406186'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.mwe2.language' version='2.13.0.v20220519-1115'>
+      <properties size='1'>
+        <property name='download.size' value='235826'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.editor' version='1.18.3.20220210-1034'>
+      <properties size='1'>
+        <property name='download.size' value='407578'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.ide' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='21479'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.cmake.core' version='1.4.400.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='88931'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ui.browser' version='3.7.100.v20211105-1434'>
+      <properties size='1'>
+        <property name='download.size' value='212211'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui' version='2.7.500.v20220423-1604'>
+      <properties size='1'>
+        <property name='download.size' value='673886'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.bosch.fsp.fcal.graphical.feature' version='8.5.0.202511070755'>
+      <properties size='1'>
+        <property name='download.size' value='810'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xml.resolver' version='1.2.0.v20220401-1849'>
+      <properties size='1'>
+        <property name='download.size' value='102335'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xerces' version='2.12.2.v20220131-0835'>
+      <properties size='1'>
+        <property name='download.size' value='1568043'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.e4.core.di.extensions' version='0.17.100.v20210910-0640'>
+      <properties size='1'>
+        <property name='download.size' value='11405'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.util.position' version='1.0.1.201505202026'>
+      <properties size='1'>
+        <property name='download.size' value='14057'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.batik.dom.svg' version='1.14.0.v20210324-0332'>
+      <properties size='1'>
+        <property name='download.size' value='256732'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.emf.common' version='2.26.0.v20220325-0806'>
+      <properties size='1'>
+        <property name='download.size' value='21380'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.text.quicksearch' version='1.1.300.v20211203-1705'>
+      <properties size='1'>
+        <property name='download.size' value='97972'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.http' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='239251'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.cmake.ui' version='1.3.500.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='60875'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.osgi.util.xml' version='1.0.2.202109301733'>
+      <properties size='1'>
+        <property name='download.size' value='18738'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.p2.ui.sdk' version='1.2.4.v20220213-1624'>
+      <properties size='1'>
+        <property name='download.size' value='70163'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.xtext.common.types' version='2.27.0.v20220530-0402'>
+      <properties size='1'>
+        <property name='download.size' value='513063'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.e3.ui' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='44306'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.compare' version='3.8.400.v20220420-1133'>
+      <properties size='1'>
+        <property name='download.size' value='824134'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.ecf.filetransfer.ssl.feature' version='1.1.401.v20210409-2301'>
+      <properties size='1'>
+        <property name='download.size' value='24308'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.gdb' version='7.1.300.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='20573'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.gmf.runtime' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='121892'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.compiler.apt' version='1.4.100.v20220318-0906'>
+      <properties size='1'>
+        <property name='download.size' value='226118'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.log4j' version='1.2.19.v20220208-1728'>
+      <properties size='1'>
+        <property name='download.size' value='367021'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jface.databinding' version='1.13.0.v20210619-1146'>
+      <properties size='1'>
+        <property name='download.size' value='302447'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='io.github.classgraph' version='4.8.138.v20211212-1642'>
+      <properties size='1'>
+        <property name='download.size' value='604314'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.emf.commands.core' version='1.7.0.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='29656'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.ecf.provider.filetransfer.httpclient5' version='1.0.300.v20220215-0126'>
+      <properties size='1'>
+        <property name='download.size' value='84956'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.diagram.model' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='777788'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.cdt' version='10.7.0.202206081808'>
+      <properties size='1'>
+        <property name='download.size' value='21752'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.cdt.codan.core.cxx' version='3.5.200.202204200013'>
+      <properties size='1'>
+        <property name='download.size' value='81590'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.emf.codegen.ecore' version='2.30.0.v20220426-0617'>
+      <properties size='1'>
+        <property name='download.size' value='1109862'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.swt.gtk.linux.x86_64' version='3.120.0.v20220530-1036'>
+      <properties size='1'>
+        <property name='download.size' value='2166207'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.emf.ui' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='13925'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jdt.junit4.runtime' version='1.2.0.v20210326-1251'>
+      <properties size='1'>
+        <property name='download.size' value='26897'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.sirius.ext.draw2d' version='7.0.4.202208240753'>
+      <properties size='1'>
+        <property name='download.size' value='31489'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='org.eclipse.equinox.p2.rcp.feature' version='1.4.1600.v20220518-1326'>
+      <properties size='1'>
+        <property name='download.size' value='21377'/>
+      </properties>
+      <repositoryProperties size='1'>
+        <property name='artifact.folder' value='true'/>
+      </repositoryProperties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.jetty.servlet' version='10.0.9'>
+      <properties size='1'>
+        <property name='download.size' value='165987'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.equinox.concurrent' version='1.2.100.v20211021-1418'>
+      <properties size='1'>
+        <property name='download.size' value='27011'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.wst.common.frameworks.ui' version='1.2.401.v202007142017'>
+      <properties size='1'>
+        <property name='download.size' value='159532'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.m2e.lifecyclemapping.defaults' version='1.17.1.20210115-1536'>
+      <properties size='1'>
+        <property name='download.size' value='10700'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.xml.serializer' version='2.7.1.v201005080400'>
+      <properties size='1'>
+        <property name='download.size' value='300769'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.eclipse.gmf.runtime.draw2d.ui' version='1.9.1.202204130739'>
+      <properties size='1'>
+        <property name='download.size' value='326240'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='org.apache.httpcomponents.httpclient' version='4.5.13.v20210128-2225'>
+      <properties size='1'>
+        <property name='download.size' value='1045967'/>
+      </properties>
+    </artifact>
+  </artifacts>
+</repository>
